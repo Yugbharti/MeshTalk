@@ -138,29 +138,7 @@ sequenceDiagram
 
 ---
 
-## 6. Project Status & Roadmap
-
-This project is being built in phases, from basic peer connection up to group
-chats and a packaged app. See [`agent.md`](./agent.md) for the full phase-by-phase
-implementation plan and coding conventions used in this repository.
-
-| Phase | Status |
-|---|---|
-| 0 — Setup & Foundations | ⬜ Not started |
-| 1 — Identity & Keys | ⬜ Not started |
-| 2 — Peer Discovery | ⬜ Not started |
-| 3 — Direct Messaging (1:1) | ⬜ Not started |
-| 4 — NAT Traversal & Reliability | ⬜ Not started |
-| 5 — Message-Level Encryption | ⬜ Not started |
-| 6 — Offline Messages & Persistence | ⬜ Not started |
-| 7 — Group Chats | ⬜ Not started |
-| 8 — CLI / UI | ⬜ Not started |
-| 9 — Testing & Hardening | ⬜ Not started |
-| 10 — Polish & Packaging | ⬜ Not started |
-
----
-
-## 7. Security Notes
+## 6. Security Notes
 
 - Your private key never leaves your device — it's generated and stored locally.
 - Bootstrap nodes only help you *join* the network; they don't relay or store messages.
@@ -170,7 +148,7 @@ implementation plan and coding conventions used in this repository.
 
 ---
 
-## 8. Getting Started
+## 7. Getting Started
 
 > Setup instructions will be filled in once Phase 0 is implemented.
 
