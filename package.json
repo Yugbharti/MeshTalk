@@ -1,0 +1,60 @@
+{
+  "name": "meshtalk",
+  "version": "1.0.0",
+  "description": "A messaging app with **no central server**. There are no accounts to register, no\r company database storing your messages, and no single point of failure. Every user\r runs a small program (a \"node\") that talks directly to other users' nodes.",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yugbharti/MeshTalk.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Yugbharti/MeshTalk/issues"
+  },
+  "homepage": "https://github.com/Yugbharti/MeshTalk#readme",
+  "dependencies": {
+    "@chainsafe/libp2p-gossipsub": "^14.1.2",
+    "@chainsafe/libp2p-yamux": "^8.0.1",
+    "@libp2p/autonat": "^3.0.26",
+    "@libp2p/bootstrap": "^12.0.29",
+    "@libp2p/circuit-relay-v2": "^4.2.11",
+    "@libp2p/crypto": "^5.1.22",
+    "@libp2p/dcutr": "^3.0.26",
+    "@libp2p/identify": "^4.1.12",
+    "@libp2p/interface-peer-id": "^2.0.2",
+    "@libp2p/kad-dht": "^16.4.2",
+    "@libp2p/mdns": "^12.0.29",
+    "@libp2p/noise": "^1.0.1",
+    "@libp2p/peer-id-factory": "^4.2.4",
+    "@libp2p/ping": "^3.1.11",
+    "@libp2p/tcp": "^11.0.26",
+    "@multiformats/multiaddr": "^13.0.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/inquirer": "^9.0.10",
+    "better-sqlite3": "^13.0.3",
+    "ed2curve": "^0.3.0",
+    "inquirer": "^14.0.2",
+    "it-length-prefixed": "^11.0.1",
+    "it-pipe": "^3.0.1",
+    "libp2p": "^3.3.8",
+    "tweetnacl": "^1.0.3",
+    "tweetnacl-util": "^0.15.1",
+    "uint8arrays": "^6.1.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.1.2",
+    "eslint": "^10.8.0",
+    "prettier": "^3.9.6",
+    "tsx": "^4.23.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.65.0"
+  }
+}
